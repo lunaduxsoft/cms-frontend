@@ -1,0 +1,92 @@
+import { Field } from "@/data/interfaces/shared.interface";
+
+export const userUpdateFormFields = (
+  reportingManagers: { label: string; value: string }[],
+  roles: any[],
+  groups: any[]
+): Field[] => [
+  {
+    label: "First Name",
+    name: "first_name",
+    placeholder: "Enter First Name",
+    type: "text",
+    gridCols: 2,
+    required: true,
+  },
+  {
+    label: "Middle Name",
+    name: "middle_name",
+    placeholder: "Enter Middle Name",
+    type: "text",
+    gridCols: 2,
+    required: false,
+  },
+  {
+    label: "Last Name",
+    name: "last_name",
+    placeholder: "Enter Last Name",
+    type: "text",
+    gridCols: 2,
+    required: true,
+  },
+  {
+    label: "Mobile Number",
+    name: "mobile_number",
+    placeholder: "Enter Mobile Number",
+    type: "text",
+    gridCols: 2,
+    required: true,
+  },
+  {
+    label: "Email",
+    name: "email_id",
+    placeholder: "Enter Email ID",
+    type: "email",
+    gridCols: 2,
+    required: true,
+  },
+  {
+    label: "Reporing Manager",
+    name: "reporting_manager_id",
+    placeholder: "Select Reporting Manager",
+    type: "select",
+    options: reportingManagers,
+    gridCols: 2,
+    search: true,
+    required: false,
+  },
+  {
+    label: "Designation",
+    name: "designation",
+    placeholder: "Enter Desgination",
+    type: "text",
+    gridCols: 2,
+    required: true,
+  },
+  {
+    label: "Department Group",
+    name: "group_ids",
+    placeholder: "Select Department Group",
+    type: "multiSelect",
+    options: groups.map((group) => ({
+      id: group.id,
+      value: group.id,
+      label: group.name,
+    })),
+    gridCols: 2,
+    required: false,
+  },
+  {
+    label: "Roles",
+    name: "role_ids",
+    placeholder: "Select Roles",
+    type: "multiSelect",
+    options: roles.map((role) => ({
+      id: role.id,
+      value: role.id,
+      label: role.name,
+    })),
+    gridCols: 2,
+    required: true,
+  },
+];

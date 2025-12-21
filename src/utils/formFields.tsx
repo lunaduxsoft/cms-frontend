@@ -1,0 +1,160 @@
+import { Field } from "@/data/interfaces/shared.interface";
+
+export const roleFormFields: Field[] = [
+  {
+    name: "name",
+    label: "Name",
+    placeholder: "Enter Role Name",
+    type: "text",
+    gridCols: 2,
+    required: true,
+    maxLength: 50,
+    validate: (value: string) => {
+      if (value && value.length < 3) {
+        return "Role name must be at least 3 characters long";
+      }
+      return null;
+    },
+  },
+  {
+    name: "description",
+    label: "Description",
+    placeholder: "Enter Role Description",
+    type: "textarea",
+    gridCols: 4,
+    required: false,
+    maxLength: 200,
+  },
+];
+
+export const userFormFields = (
+  roles: { name: string; id: string }[],
+  countryCodes: { label: string; value: string }[],
+  reportingManagers: { label: string; value: string }[],
+  groups: any[],
+  timezones: { label: string; value: string }[]
+): Field[] => [
+  {
+    label: "Employee ID",
+    name: "employee_id",
+    placeholder: "Enter Employee ID",
+    type: "text",
+    gridCols: 2,
+    required: false,
+  },
+  {
+    label: "First Name",
+    name: "first_name",
+    placeholder: "Enter First Name",
+    type: "text",
+    gridCols: 2,
+    required: true,
+  },
+  {
+    label: "Middle Name",
+    name: "middle_name",
+    placeholder: "Enter Middle Name",
+    type: "text",
+    gridCols: 2,
+    required: false,
+  },
+  {
+    label: "Last Name",
+    name: "last_name",
+    placeholder: "Enter Last Name",
+    type: "text",
+    gridCols: 2,
+    required: true,
+  },
+  {
+    label: "Mobile Area Code",
+    name: "country_id",
+    placeholder: "Select Mobile Area Code",
+    type: "select",
+    options: countryCodes,
+    search: true,
+    gridCols: 2,
+    required: true,
+  },
+  {
+    label: "Mobile Number",
+    name: "mobile_number",
+    placeholder: "Enter Mobile Number",
+    type: "text",
+    gridCols: 2,
+    required: true,
+  },
+  {
+    label: "Email",
+    name: "email_id",
+    placeholder: "Enter Email ID",
+    type: "email",
+    gridCols: 2,
+    required: true,
+  },
+  {
+    label: "Reporting Manager",
+    name: "reporting_manager_id",
+    placeholder: "Select Reporting Manager",
+    type: "select",
+    options: reportingManagers,
+    gridCols: 2,
+    search: true,
+    required: false,
+  },
+  {
+    label: "Department Group",
+    name: "group_ids",
+    placeholder: "Select Department Group",
+    type: "multiSelect",
+    options: groups.map((group) => ({
+      id: group.id,
+      name: group.name,
+      value: group.id,
+      label: group.name,
+    })),
+    gridCols: 2,
+    required: false,
+  },
+  {
+    label: "Select Timezone",
+    name: "timezone_id",
+    placeholder: "Select Timezone",
+    type: "select",
+    options: timezones,
+    required: true,
+    search: true,
+    gridCols: 2,
+  },
+  {
+    label: "Designation",
+    name: "designation",
+    placeholder: "Enter Desgination",
+    type: "text",
+    gridCols: 2,
+    required: true,
+    search: true,
+  },
+  {
+    label: "Roles",
+    name: "role_ids",
+    placeholder: "Select Roles",
+    type: "multiSelect",
+    options: roles.map((role) => ({
+      id: role.id,
+      value: role.id,
+      label: role.name,
+    })),
+    gridCols: 2,
+    required: true,
+    search: true,
+  },
+  {
+    label: "Send Invite",
+    name: "send_invite",
+    placeholder: "Send Invite",
+    type: "checkbox",
+    gridCols: 2,
+    defaultValue: true,
+  },
+];

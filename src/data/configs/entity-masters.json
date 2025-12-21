@@ -1,0 +1,170 @@
+{
+  "entityMasters": [
+    {
+      "icon": "FaGlobeAfrica",
+      "name": "Region",
+      "color": "#2C71ED",
+      "desc": "Manage geographical regions for organizing and reporting data.",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "placeholder": "Enter Description",
+          "type": "textarea",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 200
+        }
+      ]
+    },
+    {
+      "icon": "BsBoundingBoxCircles",
+      "name": "Zone",
+      "color": "#FB9044",
+      "desc": "Define specific zones within larger regions for more granular geographical management.",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "placeholder": "Enter Description",
+          "type": "textarea",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 200
+        }
+      ]
+    },
+    {
+      "icon": "IoMapOutline",
+      "name": "Territory",
+      "color": "#2C71ED",
+      "desc": "Manage designated territories, often used for sales, service, or operational assignments.",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "placeholder": "Enter Description",
+          "type": "textarea",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 200
+        }
+      ]
+    },
+    {
+      "icon": "MdMap",
+      "name": "States",
+      "color": "#2C71ED",
+      "desc": "Manage state or province level administrative divisions within countries.",
+      "fields": [
+        {
+          "name": "country_id",
+          "label": "Select Country",
+          "placeholder": "Enter Country e.g., India",
+          "type": "select",
+          "options": [],
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name e.g., Delhi",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "state_code",
+          "label": "State Code",
+          "placeholder": "Enter State Code e.g., IN_DL",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 10
+        }
+      ]
+    },
+    {
+      "icon": "FaMapLocationDot",
+      "name": "City",
+      "color": "#FB9044",
+      "desc": "Manage city-level geographical locations within states or regions.",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "placeholder": "Enter Description",
+          "type": "textarea",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 200
+        }
+      ]
+    },
+    {
+      "icon": "MdBrightnessLow",
+      "name": "Branch",
+      "color": "#2C71ED",
+      "desc": "Manage individual branch locations or offices of the organization.",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "placeholder": "Enter Description",
+          "type": "textarea",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 200
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "request_id": "REQ-20251015-001",
+    "request_type": "Legal Approval",
+    "submitted_by": "Amit Sharma",
+    "current_approver": "Priya Nair",
+    "submitted_date": "2025-10-10T09:45:00Z",
+    "status": "Pending"
+  },
+  {
+    "id": "2",
+    "request_id": "REQ-20251015-002",
+    "request_type": "Legal Approval",
+    "submitted_by": "Tejaswi Anand",
+    "current_approver": "Ravi Verma",
+    "submitted_date": "2025-10-09T14:22:00Z",
+    "status": "Approved"
+  },
+  {
+    "id": "3",
+    "request_id": "REQ-20251015-003",
+    "request_type": "Legal Approval",
+    "submitted_by": "Kiran Patel",
+    "current_approver": "Arjun Mehta",
+    "submitted_date": "2025-10-12T08:30:00Z",
+    "status": "Pending"
+  },
+  {
+    "id": "4",
+    "request_id": "REQ-20251015-004",
+    "request_type": "Legal Approval",
+    "submitted_by": "Rahul Singh",
+    "current_approver": "Sneha Kapoor",
+    "submitted_date": "2025-10-05T17:05:00Z",
+    "status": "Rejected"
+  },
+  {
+    "id": "5",
+    "request_id": "REQ-20251015-005",
+    "request_type": "Legal Approval",
+    "submitted_by": "Manisha Gupta",
+    "current_approver": "Vikas Rao",
+    "submitted_date": "2025-10-08T10:18:00Z",
+    "status": "Approved"
+  },
+  {
+    "id": "6",
+    "request_id": "REQ-20251015-006",
+    "request_type": "Legal Approval",
+    "submitted_by": "Arun Kumar",
+    "current_approver": "Meena Joseph",
+    "submitted_date": "2025-10-11T11:45:00Z",
+    "status": "Pending"
+  },
+  {
+    "id": "7",
+    "request_id": "REQ-20251015-007",
+    "request_type": "Legal Approval",
+    "submitted_by": "Divya Menon",
+    "current_approver": "Rohit Sinha",
+    "submitted_date": "2025-10-07T13:00:00Z",
+    "status": "Approved"
+  },
+  {
+    "id": "8",
+    "request_id": "REQ-20251015-008",
+    "request_type": "Legal Approval",
+    "submitted_by": "Saurabh Jain",
+    "current_approver": "Anita Das",
+    "submitted_date": "2025-10-13T15:40:00Z",
+    "status": "Pending"
+  },
+  {
+    "id": "9",
+    "request_id": "REQ-20251015-009",
+    "request_type": "Legal Approval",
+    "submitted_by": "Neha Reddy",
+    "current_approver": "Ravi Verma",
+    "submitted_date": "2025-10-06T09:10:00Z",
+    "status": "Rejected"
+  },
+  {
+    "id": "10",
+    "request_id": "REQ-20251015-010",
+    "request_type": "Legal Approval",
+    "submitted_by": "Rohan Desai",
+    "current_approver": "Priya Nair",
+    "submitted_date": "2025-10-14T12:25:00Z",
+    "status": "Approved"
+  }
+]

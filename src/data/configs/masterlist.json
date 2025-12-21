@@ -1,0 +1,181 @@
+{
+  "whistleblowerMasters": [
+    {
+      "icon": "MdLabelOutline",
+      "name": "Tags",
+      "color": "#29BEE7",
+      "desc": "Manage tags used for categorizing and organizing whistleblower reports.",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "placeholder": "Enter Description",
+          "type": "textarea",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 200
+        }
+      ]
+    },
+    {
+      "icon": "TbFlagCheck",
+      "name": "Status",
+      "color": "#9168F6",
+      "desc": "Define the different statuses a whistleblower report can have throughout its lifecycle (e.g., New, Investigating, Resolved).",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "placeholder": "Enter Description",
+          "type": "textarea",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 200
+        }
+      ]
+    },
+
+    {
+      "icon": "MdLowPriority",
+      "name": "Priority",
+      "color": "#FABB2D",
+      "desc": "Establish priority levels to indicate the urgency of addressing specific whistleblower reports.",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "placeholder": "Enter Description",
+          "type": "textarea",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 200
+        }
+      ]
+    }
+  ],
+  "fraudMasters": [
+    {
+      "icon": "FaWpforms",
+      "name": "Fields",
+      "color": "#2C71ED",
+      "desc": "Manage the individual input fields used within various forms for data collection."
+    },
+    {
+      "icon": "FaRegListAlt",
+      "name": "Form Type",
+      "color": "#E67E22",
+      "desc": "Define different types of forms used for specific purposes, such as fraud reporting or case intake."
+    },
+    {
+      "icon": "FaCalendarAlt",
+      "name": "Holiday List",
+      "color": "#E63946",
+      "desc": "Manage the official list of holidays and events across the organization."
+    },
+    {
+      "icon": "MdLabelOutline",
+      "name": "Investigation Types",
+      "color": "#2C71ED",
+      "desc": "Categorize the different types of fraud investigations conducted (e.g., Internal, External, Financial).",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "placeholder": "Enter Description",
+          "type": "textarea",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 200
+        }
+      ]
+    },
+    {
+      "icon": "MdLabelOutline",
+      "name": "Investigation Stages",
+      "color": "#2C71ED",
+      "desc": "Define the distinct stages within the fraud investigation process (e.g., Initial Assessment, Evidence Gathering, Reporting).",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "placeholder": "Enter Description",
+          "type": "textarea",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 200
+        }
+      ]
+    },
+    {
+      "icon": "TbUserBolt",
+      "name": "Incident Categorization",
+      "color": "#2C71ED",
+      "desc": "Categorize the specific types of fraudulent activities being tracked or investigated (e.g., Embezzlement, Bribery, Data Theft).",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "placeholder": "Enter Name",
+          "type": "text",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 50
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "placeholder": "Enter Description",
+          "type": "textarea",
+          "gridCols": 4,
+          "required": true,
+          "maxLength": 200
+        }
+      ]
+    }
+  ]
+}
